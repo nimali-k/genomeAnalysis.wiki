@@ -42,7 +42,7 @@ Nanopore long reads available at
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
 | Assemble the genome with different assemblers or parameters | April 10 | April 30 | 20 | Flye,Canu|
 | Evaluate the assemblers | April 10 | April 30| 5 | Mercury, MUMmerplot|
-| Assemble and annotate the chloroplast genome | April 27 | May 15| 5 | Metabat, GetOrganelle, BRAKER |
+| Assemble and annotate the chloroplast genome | April 27 | May 15| 10 | Metabat, GetOrganelle, BRAKER |
  
 
 ## Workflow 
