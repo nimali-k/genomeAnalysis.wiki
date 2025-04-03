@@ -27,7 +27,10 @@ Additionally, the project seeks to create a chloroplast-level assembly and annot
 * Reads will then be assembled using Flye De Novo assembler at UPPMAX. This can be a bottleneck step as it require more computational time and power.
 * Assembly quality will then be measured and parameters will be finetuned for high performance and comparison analysis for various assemblers
 * Once the assemble is of accepted quality(Higher N50, fewer contigs), it can then be polished with extracted Illumina reads from the repository(mentioned on the data section)  responsible for chromosome 3 using Pilon software tool available at UPPMAX. This is a crucial step and need to be completed with higher accuracy as this assembly will be vital for all future analyses. 
-* 
+* Overall assembly quality will then be assessed using QUAST tool available at UPPMAX. 
+* Once the quality is measured the structural and functional annotation on the genome can be performed using BREAKER or EggNoGMapper
+* Differential expression analysis can be performed with a few steps : 
+    **
 
 
 ### Data 
