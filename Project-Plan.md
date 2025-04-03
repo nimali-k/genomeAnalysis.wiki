@@ -1,11 +1,14 @@
  
-### Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses 
+### Chromosome-level genome assembly of _Niphotrichum japonicum_ provides new insights into heat stress responses in mosses 
 
-Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q,Zhang L, Dong S and Liu Y (2023)Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses. Front. Plant Sci. 14:1271357. doi: 10.3389/fpls.2023.1271357
+Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q,Zhang L, Dong S and Liu Y (2023)Chromosome-level genome assembly of _Niphotrichum japonicum_ provides new insights into heat stress responses in mosses. Front. Plant Sci. 14:1271357. doi: 10.3389/fpls.2023.1271357
 
 ## Introduction  
 
+_Niphotrichum japonicum_ moss species which are resilient to high heat and drought conditions is a good species to study the genes capable of withstanding these harsh conditions, thereby providing knowledge to develop crops with high resilience. Zhou et. all in their study to identify these heat resistant gene expressions assembled the genome of size 191.61 MB with 14 pseudochromosomes using Nanopre long reads and Hi-C scaffolding. The genome was highly syntenic except for the sex chromosome and they managed to identify 10,019 unique genes which may contribute to resilience. From the genes they identified that 37.44% of genes showed differential expression under heat stress. 
 
+Additionally, upregulation of heat shock proteins(HSPs), late embryogenesis abundant(LEA) proteins, and reactive oxygen species(ROS) scavenging genes and downregulation of pentatricopeptide repeat (PPR) genes involved in photosynthesis were identified. Authors observed that whole-genome duplication(WGD) event has shared with _Physcomitrium patens_ and high gene duplication rates in sex chromosomes with certain duplicated genes showing functional divergence under heat stress. 
+For functional and structural behaviours authors states that clusters of heat-responsive genes suggest co-regulated islands and the hub genes found by weighted gene correlation network analysis(WGCNA) analysis linked to heat resistance.
 
 ## Aim of the project
  
