@@ -12,7 +12,9 @@ Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q,Zhang L, Dong S and Liu Y (2023)Chromosome-
 ## Materials and Methods  
 
 
-## Timeline 
+## Timeline
+ 
+### Basic Analysis 
 
 | Task  | Start Date | End Date | Time(hrs)| Software/Tools|
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
@@ -24,7 +26,12 @@ Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q,Zhang L, Dong S and Liu Y (2023)Chromosome-
 | Assembly quality assessment | April 17| April 20 | 5| BUSCO, QUAST |
 | Structural and functional annotation | April 17 | May 1st| 10 |  |
 | Differential expression analysis (including different comparisons) | May 1st | May 8 | 15 |  |
-| Assemble the genome with different assemblers or parameters | April 10 | April 27 | 20 | Flye,Canu  |
+
+### Extra Analysis 
+
+| Task  | Start Date | End Date | Time(hrs)| Software/Tools|
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
+| Assemble the genome with different assemblers or parameters | April 10 | April 27 | 20 | Flye,Canu |
 | Evaluate the assemblers | April 10 | April 27| 5 | Mercury| 
 
 
