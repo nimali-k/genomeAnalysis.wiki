@@ -55,7 +55,7 @@ Nanopore long reads available at
 
 [[images/workflow.png]]
 
-<img src="/images/workflow.png">
+<img src="images/workflow.png">
 
 Differential expression analysis
 
