@@ -24,8 +24,8 @@ Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q,Zhang L, Dong S and Liu Y (2023)Chromosome-
 | Assembly quality assessment | April 17| April 20 | 5| BUSCO, QUAST |
 | Structural and functional annotation | April 17 | May 1st| 10 |  |
 | Differential expression analysis (including different comparisons) | May 1st | May 8 | 15 |  |
-| Assemble the genome with different assemblers or parameters | May 1st | May 8 | 10 |  |
-| Evaluate the assemblers | May 1st | May 8 | 5 | Mercury| 
+| Assemble the genome with different assemblers or parameters | April 10 | April 27 | 20 | Flye,Canu  |
+| Evaluate the assemblers | April 10 | April 27| 5 | Mercury| 
 
 
 ## Workflow 
