@@ -14,11 +14,11 @@ Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q,Zhang L, Dong S and Liu Y (2023)Chromosome-
 
 ## Timeline 
 
-| ### Date  | ### Tasks |
-| ------------- |:-------------:|
-|  2025/Apr/03   | Download data and complete the initial project plan |
-|      |     |
-|      |     |
+| Task  | Start Date | End Date |
+| ------------- |:-------------:|:-------------:|
+|  Create GitHub Repository| April 1| April  |
+| Download data and complete the initial project plan|  April 2   | April 3|
+|      |     | |
 
 ## Workflow 
 
