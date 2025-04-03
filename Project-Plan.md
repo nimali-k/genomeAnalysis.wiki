@@ -53,7 +53,7 @@ Nanopore long reads available at
 
 ## Workflow 
 
-![This is an alt text.](/images/workflow.png "workflow of the project")
+![Figure 01: Project Workflow ](/images/workflow.png "workflow of the project")
 
 Differential expression analysis
 
