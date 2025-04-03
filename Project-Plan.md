@@ -21,11 +21,13 @@ Additionally, the project seeks to create a chloroplast-level assembly and annot
 
 ## Materials and Methods  
 
-### Tasks 
+### Steps 
 
 * First, filtered nanopore reads(for chromosome 3) will be downloaded to UPPMAX and it will be checked for quality using FASTQC analysis.
-*  
-
+* Reads will then be assembled using Flye De Novo assembler at UPPMAX. This can be a bottleneck step as it require more computational time and power.
+* Assembly quality will then be measured and parameters will be finetuned for high performance and comparison analysis for various assemblers
+* Once the assemble is of accepted quality(Higher N50, fewer contigs), it can then be polished with extracted Illumina reads from the repository(mentioned on the data section)  responsible for chromosome 3 using Pilon software tool available at UPPMAX. This is a crucial step and need to be completed with higher accuracy as this assembly will be vital for all future analyses. 
+* 
 
 
 ### Data 
