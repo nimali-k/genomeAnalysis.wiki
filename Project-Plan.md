@@ -32,7 +32,7 @@ Nanopore long reads available at
 | Polish the assembly with Illumina reads | April 10 | April 17| 10 | Pilon |
 | Assembly quality assessment | April 17| April 20 | 5| BUSCO, QUAST |
 | Structural and functional annotation | April 17 | May 1st| 10 |BRAKER,EggNOGmapper|
-| Differential expression analysis (including different comparisons) | May 1st | May 15 | 15 | BWA, SAMTools,DESeq2 |
+| Differential expression analysis (including different comparisons) | May 1st | May 15 | 15 | BWA, SAMTools,DESeq2,Htseq |
 | Complete project documentation with answers, prepare presentation and submit the project | May 15 | May 23 | 15 | GitHub Wiki, PowerPoint |
 
 
