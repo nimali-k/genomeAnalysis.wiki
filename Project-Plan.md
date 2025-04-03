@@ -3,12 +3,15 @@
 
 Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q,Zhang L, Dong S and Liu Y (2023)Chromosome-level genome assembly of _Niphotrichum japonicum_ provides new insights into heat stress responses in mosses. Front. Plant Sci. 14:1271357. doi: 10.3389/fpls.2023.1271357
 
-## Introduction  
+## Summary of Paper  
 
-_Niphotrichum japonicum_ moss species which are resilient to high heat and drought conditions is a good species to study the genes capable of withstanding these harsh conditions, thereby providing knowledge to develop crops with high resilience. Zhou et. all in their study to identify these heat resistant gene expressions assembled the genome of size 191.61 MB with 14 pseudochromosomes using Nanopre long reads and Hi-C scaffolding. The genome was highly syntenic except for the sex chromosome and they managed to identify 10,019 unique genes which may contribute to resilience. From the genes they identified that 37.44% of genes showed differential expression under heat stress. 
+The moss species _Niphotrichum japonicum_ is highly resilient to extreme heat and drought conditions, making it an ideal model for studying genes involved in stress tolerance. Understanding these genes could provide valuable insights for developing crops with enhanced resilience.
 
-Additionally, upregulation of heat shock proteins(HSPs), late embryogenesis abundant(LEA) proteins, and reactive oxygen species(ROS) scavenging genes and downregulation of pentatricopeptide repeat (PPR) genes involved in photosynthesis were identified. Authors observed that whole-genome duplication(WGD) event has shared with _Physcomitrium patens_ and high gene duplication rates in sex chromosomes with certain duplicated genes showing functional divergence under heat stress. 
-For functional and structural behaviours authors states that clusters of heat-responsive genes suggest co-regulated islands and the hub genes found by weighted gene correlation network analysis(WGCNA) analysis linked to heat resistance.
+In the study by Zhou et al., the genome of _N. japonicum_ was assembled to identify heat-resistant gene expressions. The assembled genome was 191.61 MB in size and consisted of 14 pseudochromosomes, constructed using Nanopore long reads and Hi-C scaffolding. The genome exhibited high synteny, except for the sex chromosome, and the researchers identified 10,019 unique genes that may contribute to stress resilience. Among these, 37.44% showed differential expression under heat stress.
+
+Additionally, the study found an upregulation of heat shock proteins (HSPs), late embryogenesis abundant (LEA) proteins, and reactive oxygen species (ROS) scavenging genes. In contrast, pentatricopeptide repeat (PPR) genes, which play a role in photosynthesis, were downregulated under heat stress. The authors also observed evidence of whole-genome duplication (WGD), shared with _Physcomitrium patens_, and high gene duplication rates in sex chromosomes. Some of these duplicated genes exhibited functional divergence in response to heat stress.
+
+For functional and structural characteristics, the authors reported that clusters of heat-responsive genes formed co-regulated islands. Additionally, weighted gene correlation network analysis (WGCNA) identified hub genes associated with heat resistance.
 
 ## Aim of the project
  
