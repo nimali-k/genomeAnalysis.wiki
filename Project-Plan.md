@@ -5,11 +5,23 @@ Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q,Zhang L, Dong S and Liu Y (2023)Chromosome-
 
 ## Introduction  
 
+
+
 ## Aim of the project 
 
 ## Materials and Methods  
 
-## Timeline
+
+## Timeline 
+
+| ### Date  | ### Tasks |
+| ------------- |:-------------:|
+|  2025/Apr/03   | Download data and complete the initial project plan |
+|      |     |
+|      |     |
+
+## Workflow 
+
 
 ## Data Management
 
