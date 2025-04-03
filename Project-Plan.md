@@ -21,9 +21,16 @@ Additionally, the project seeks to create a chloroplast-level assembly and annot
 
 ## Materials and Methods  
 
+### Tasks 
+
+* First, filtered nanopore reads(for chromosome 3) will be downloaded to UPPMAX and it will be checked for quality using FASTQC analysis.
+*  
+
+
+
 ### Data 
 
-Nanopore long reads available at 
+Data used for the project available at National Genomics Data Center (NGDC; https://ngdc.cncb.ac.cn/bioproject/) under the the BioProject accession number PRJCA017860 and figshare (https://figshare.com/) data repository (doi: 10.6084/m9.figshare.23573514)  
 
 ## Timeline
  
@@ -53,7 +60,7 @@ Nanopore long reads available at
 
 ## Workflow 
 
-!['Figure 01 : Project workflow'](https://github.com/nimali-k/GA_1MB462nimk/blob/main/images/workflow.png "Figure 01: Project Workflow")
+!['Figure 01 : Project workflow'](https://github.com/nimali-k/GA_1MB462nimk/blob/main/images/workflow.png)
 
 
 
