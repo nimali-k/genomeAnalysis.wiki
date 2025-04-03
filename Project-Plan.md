@@ -7,10 +7,17 @@ Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q,Zhang L, Dong S and Liu Y (2023)Chromosome-
 
 
 
-## Aim of the project 
+## Aim of the project
+ 
+This project aims to assemble a chromosome-level sequence (chromosome 3) of Niphotrichum japonicum and analyze gene expression levels related to adaptation to harsh environments, such as high heat and drought. Various assemblers and parameters will be used for this analysis.
+
+Additionally, the project seeks to create a chloroplast-level assembly and annotate the genome to identify specific genes associated with these adaptive traits.
 
 ## Materials and Methods  
 
+### Data 
+
+Nanopore long reads available at 
 
 ## Timeline
  
@@ -26,7 +33,7 @@ Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q,Zhang L, Dong S and Liu Y (2023)Chromosome-
 | Assembly quality assessment | April 17| April 20 | 5| BUSCO, QUAST |
 | Structural and functional annotation | April 17 | May 1st| 10 |BRAKER,EggNOGmapper|
 | Differential expression analysis (including different comparisons) | May 1st | May 15 | 15 | BWA, SAMTools,DESeq2 |
-| Complete project documentation with answers, prepare presentation and submit the project | May 15 | May 23 | 15 |  |
+| Complete project documentation with answers, prepare presentation and submit the project | May 15 | May 23 | 15 | GitHub Wiki, PowerPoint |
 
 
 ### Extra Analysis 
