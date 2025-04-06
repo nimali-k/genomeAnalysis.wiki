@@ -31,7 +31,9 @@ Additionally, the project seeks to create a chloroplast-level assembly and annot
 * Overall assembly quality will then be assessed using QUAST tool available at UPPMAX. MUMmerplot will also be used to compare the assemblies by ploting the dotplots.
 * Once the quality is measured the structural and functional annotation on the genome can be performed using BREAKER or EggNoGMapper
 * Differential expression analysis can be performed with several steps : 
-    *
+    * Read count calculation by DESeq2 package in R Bioconducter to to estimate variance-mean dependence in the counted reads against gene features under different heat conditions, and test for differential expression based. 
+    * Genome visualization using IGV tool and Artemis Comparison Tool (ACT) 
+    * RNA mapping 
 
 ### Data 
 
@@ -48,6 +50,7 @@ Data used for the project available at National Genomics Data Center (NGDC; http
 | Reads Pre-processing and quality check | April 3  | April 10| 5| Trimmomatic, FastQC |
 | De Novo Genome assembly of Nanopore reads| April 3| April 10| 10-12| Flye |
 | Polish the assembly with Illumina reads | April 10 | April 17| 10 | Pilon |
+| Repeat Masking the assembly for repeats and inconsitency | April 17 | April 20| 5 | RpeatMasker |
 | Assembly quality assessment | April 17| April 20 | 5| BUSCO, QUAST |
 | Structural and functional annotation | April 17 | May 1st| 10 |BRAKER,EggNOGmapper|
 | Differential expression analysis (including different comparisons) | May 1st | May 15 | 15 | BWA, SAMTools,DESeq2,Htseq |
@@ -58,9 +61,9 @@ Data used for the project available at National Genomics Data Center (NGDC; http
 
 | Task  | Start Date | End Date | Time(hrs)| Software/Tools|
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
-| Assemble the genome with different assemblers or parameters | April 10 | April 30 | 20 | Flye,Canu|
-| Evaluate the assemblers | April 10 | April 30| 5 | Mercury, MUMmerplot|
-| Assemble and annotate the chloroplast genome | April 27 | May 15| 10 | Metabat, GetOrganelle, BRAKER |
+| Assemble the genome with different assemblers or parameters | May 8 | May 15 | 20 | Flye,Canu|
+| Evaluate the assemblers | May 8 | May 20| 5 | Mercury, MUMmerplot|
+| Assemble and annotate the chloroplast genome | May 10 | May 22| 10 | Metabat, GetOrganelle, BRAKER |
  
 
 ## Workflow 
