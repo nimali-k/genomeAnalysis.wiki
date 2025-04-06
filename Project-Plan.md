@@ -26,8 +26,9 @@ Additionally, the project seeks to create a chloroplast-level assembly and annot
 * First, filtered nanopore reads(for chromosome 3) will be downloaded to UPPMAX and it will be checked for quality using FASTQC analysis.
 * Reads will then be assembled using Flye De Novo assembler at UPPMAX. This can be a bottleneck step as it require more computational time and power.
 * Assembly quality will then be measured and parameters will be finetuned for high performance and comparison analysis for various assemblers
-* Once the assemble is of accepted quality(Higher N50, fewer contigs), it can then be polished with extracted Illumina reads from the repository(mentioned on the data section)  responsible for chromosome 3 using Pilon software tool available at UPPMAX. This is a crucial step and need to be completed with higher accuracy as this assembly will be vital for all future analyses. 
-* Overall assembly quality will then be assessed using QUAST tool available at UPPMAX. 
+* Once the assemble is of accepted quality(Higher N50, fewer contigs), it can then be polished with extracted Illumina reads from the repository(mentioned on the data section)  responsible for chromosome 3 using Pilon software tool available at UPPMAX. Pilon software can be used to identify the inconsistencies between the input genome and mapped reads(alignment of short reads. This is a crucial step and need to be completed with higher accuracy as this assembly will be vital for all future analyses.  
+* To predict genomes accurately, screening the DNA sequences and detecting repeats and low complexity regions is of vital importance and RepeatMasker can be used for this purpose. Both soft masking(i:e: repeat regions to lower case letters and other regions to upper case letter) and hard masking(i.e: replacing letters in repetitive regions by the letter N for unknown sequence) has to be performed. 
+* Overall assembly quality will then be assessed using QUAST tool available at UPPMAX. MUMmerplot will also be used to compare the assemblies by ploting the dotplots.
 * Once the quality is measured the structural and functional annotation on the genome can be performed using BREAKER or EggNoGMapper
 * Differential expression analysis can be performed with several steps : 
     *
