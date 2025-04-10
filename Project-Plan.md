@@ -25,7 +25,7 @@ Additionally, the project seeks to create a chloroplast-level assembly and annot
 
 * First, filtered nanopore reads(for chromosome 3) will be downloaded to UPPMAX and it will be checked for quality using FASTQC analysis.
 * Reads will then be assembled using Flye De Novo assembler at UPPMAX. This can be a bottleneck step as it require more computational time and power.
-* Assembly quality will then be measured and parameters will be finetuned for high performance and comparison analysis for various assemblers
+* Overall assembly quality will then be assessed using QUAST tool available at UPPMAX. Once assembly quality measured then, parameters will be finetuned for high performance and comparison analysis for various assemblers
 * Once the assemble is of accepted quality(Higher N50, fewer contigs), it can then be polished with extracted Illumina reads from the repository(mentioned on the data section)  responsible for chromosome 3 using Pilon software tool available at UPPMAX. Pilon software can be used to identify the inconsistencies between the input genome and mapped reads(alignment of short reads. This is a crucial step and need to be completed with higher accuracy as this assembly will be vital for all future analyses.  
 * To predict genomes accurately, screening the DNA sequences and detecting repeats and low complexity regions is of vital importance and RepeatMasker can be used for this purpose. Both soft masking(i:e: repeat regions to lower case letters and other regions to upper case letter) and hard masking(i.e: replacing letters in repetitive regions by the letter N for unknown sequence) has to be performed. 
 * Overall assembly quality will then be assessed using QUAST tool available at UPPMAX. MUMmerplot will also be used to compare the assemblies by ploting the dotplots.
@@ -49,9 +49,9 @@ Data used for the project available at National Genomics Data Center (NGDC; http
 | Download data and complete the initial project plan|  April 2 | April 3| 5| GitHub Wiki|
 | Reads Pre-processing and quality check | April 3  | April 10| 5| Trimmomatic, FastQC |
 | De Novo Genome assembly of Nanopore reads| April 3| April 10| 10-12| Flye |
+| Assembly quality assessment | April 17| April 20 | 5| BUSCO, QUAST |
 | Polish the assembly with Illumina reads | April 10 | April 17| 10 | Pilon |
 | Repeat Masking the assembly for repeats and inconsitency | April 17 | April 20| 5 | RpeatMasker |
-| Assembly quality assessment | April 17| April 20 | 5| BUSCO, QUAST |
 | Structural and functional annotation | April 17 | May 1st| 10 |BRAKER,EggNOGmapper|
 | Differential expression analysis (including different comparisons) | May 1st | May 15 | 15 | BWA, SAMTools,DESeq2,Htseq |
 | Complete project documentation with answers, prepare presentation and submit the project | May 15 | May 23 | 15 | GitHub Wiki, PowerPoint |
