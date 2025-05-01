@@ -4,7 +4,7 @@ scp  "E:\MScUppsala\Sem2\GA\Project_lab\results\polish_assembly.sh" nimkup@rackh
 
 #copy from uppmax to local file
 
-scp nimkup@rackham.uppmax.uu.se:/domus/h1/nimkup/genomeAnalysis/results/trim_result "E:/MScUppsala/Sem2/GA/Project_lab/results/trimmed_reads_quality/"
+scp -r nimkup@rackham.uppmax.uu.se:/domus/h1/nimkup/genomeAnalysis/results/trim_result "E:/MScUppsala/Sem2/GA/Project_lab/results/trimmed_reads_quality/"
 
 #To view a bam file content -> less will allow to see the content
  
