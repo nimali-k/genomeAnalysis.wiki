@@ -1,3 +1,9 @@
+#SSH with graphical interface 
+ssh -AX youusername@rackham.uppmax.uu.se
+
+#create an interactive session 
+interactive -A uppmax2025-2-288 -M snowy -t 02:00:00 
+
 #copy files from local machine to uppmax  
 
 scp  "E:\MScUppsala\Sem2\GA\Project_lab\results\polish_assembly.sh" nimkup@rackham.uppmax.uu.se:/domus/h1/nimkup/genomeAnalysis/codes/
