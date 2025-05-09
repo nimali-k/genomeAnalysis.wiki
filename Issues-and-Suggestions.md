@@ -13,3 +13,6 @@
 4. Copied the GeneMark key to the home directory as in the manual
    
    cp -vf /sw/bioinfo/GeneMark/4.68-es/snowy/gm_key $HOME/.gm_key
+
+5.Braker didn't produce full protein sequences braker.aa or braker.codingseq
+   create script and ran AGAT to produce the full amino acid sequences  
