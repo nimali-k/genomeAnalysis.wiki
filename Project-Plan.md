@@ -53,7 +53,7 @@ Data used for the project available at National Genomics Data Center (NGDC; http
 | Polish the assembly with Illumina reads | April 10 | April 17| 10 | Pilon |
 | Repeat Masking the assembly for repeats and inconsitency | April 17 | April 20| 5 | RpeatMasker |
 | Structural and functional annotation | April 17 | May 1st| 10 |BRAKER,EggNOGmapper|
-| Differential expression analysis (including different comparisons) | May 1st | May 15 | 15 | BWA, SAMTools,DESeq2,Htseq |
+| Differential expression analysis (including different comparisons- FeatureCounts, DeSeq2, GeneEnrichment) | May 1st | May 15 | 15 | BWA, SAMTools,DESeq2 |
 | Complete project documentation with answers, prepare presentation and submit the project | May 15 | May 23 | 15 | GitHub Wiki, PowerPoint |
 
 
