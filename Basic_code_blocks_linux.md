@@ -21,6 +21,8 @@ scp -r nimkup@rackham.uppmax.uu.se:/domus/h1/nimkup/genomeAnalysis/results/trim_
 samtools view -h aligned.bam | less 
 
 #Check disk files in human readable format
+ 
+du -sh * | sort -h
 
 ls -lh 
 
