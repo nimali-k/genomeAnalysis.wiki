@@ -18,7 +18,11 @@ scp -r nimkup@rackham.uppmax.uu.se:/domus/h1/nimkup/genomeAnalysis/results/trim_
  
 #It's worth it to use samtools view in conjunction with less, which lets you scroll through the output rows and columns without your terminal trying to print a whole bam file. 
 
-samtools view -h aligned.bam | less
+samtools view -h aligned.bam | less 
+
+#Check disk files in human readable format
+
+ls -lh 
 
 
 
