@@ -16,4 +16,12 @@
 
 5.Braker didn't produce full protein sequences braker.aa or braker.codingseq
    
- create script and ran AGAT to produce the full amino acid sequences  
+ create script and ran AGAT to produce the full amino acid sequences   
+
+## JUICER for scaffolding
+
+First load bioinfo -tools and then search for path
+
+module show Juicer
+
+/sw/mf/rackham/bioinfo-tools/pipelines/Juicer/2.0
