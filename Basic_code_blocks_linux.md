@@ -26,5 +26,9 @@ du -sh * | sort -h
 
 ls -lh 
 
+Copy files 
+
+ scp -r nimkup@rackham.uppmax.uu.se:/domus/h1/nimkup/genomeAnalysis/results/eggnog_results2/ "E:/MScUppsala/Sem2/GA/Project_lab/results/feature_count_all/"
+
 
 
