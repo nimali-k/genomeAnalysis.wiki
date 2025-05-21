@@ -73,6 +73,10 @@
 
 ### Expression analyses 
 
-31. If your expression results differ from those in the published article, why could it be? 32. How do the different samples and replicates cluster together? 33. How did you sort your differential expression results? Why? 
+31. If your expression results differ from those in the published article, why could it be? 
+
+32. How do the different samples and replicates cluster together? 
+
+33. How did you sort your differential expression results? Why? 
 
 34. Do you need a normalization step? What would you normalize against? Does DESeq do it?
