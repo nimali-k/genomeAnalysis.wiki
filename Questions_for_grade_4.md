@@ -61,7 +61,9 @@
 
 25. What are SAM files and what information can we find in them? How are BAM files different from SAM files and why do we always want to have BAM instead of SAM files? 
 
-26. What percentage of your reads map back to your contigs? Why do you think that is? 27. What do you interpret from your read coverage differences across the genome? 
+26. What percentage of your reads map back to your contigs? Why do you think that is? 
+
+27. What do you interpret from your read coverage differences across the genome? 
 
 28. Do you see big differences between replicates? 
 
