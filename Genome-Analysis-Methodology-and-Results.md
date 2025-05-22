@@ -37,8 +37,7 @@ Summary of the Flye assembler output:
 * Circular contigs: 1
 * Non-circular contigs: 56
 
-Among 57 contigs there exist 1 circular contig and all other 56 contigs are linear contigs. Circular one might belong to a plasmid or a cell organelle. 
-Assembly length is approximately 17.1 MB and the largest contig has 3.4 MB is an indication of the continuity of the assembly. The average coverage reached nearly to 400x indicates the assembly having higher sequencing depths. Overall assembly quality was then checked with both QUAST tools to further verify if the assembly is good enough to proceed with. 
+Among the 57 contigs, one is circular, while the remaining 56 are linear. The circular contig may originate from a plasmid or an organellar genome. The total assembly length is approximately 17.1 Mb, and the largest contig spans 3.4 Mb, suggesting a high level of assembly continuity. The average sequencing coverage is nearly 400×, indicating deep sequencing and strong support for the assembly. To further assess the quality, the assembly was evaluated using QUAST, ensuring it is reliable enough for downstream analyses.
 
 
 ## Assembly quality check with QUAST
