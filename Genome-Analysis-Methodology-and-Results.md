@@ -47,7 +47,7 @@ Overall assembly quality was then checked with both QUAST and BUSCO tools to ver
 
 According to this report assembly quality considered to be of good as it does not contain any 'N' s in the assembly contigs. 
 
-## Polish the assembly with pilon 
+## Polish the assembly with Pilon 
 
 ## Quality check of the polished assembly using BUSCO
 
