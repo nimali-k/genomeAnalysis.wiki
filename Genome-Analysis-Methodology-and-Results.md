@@ -47,23 +47,15 @@ According to this report assembly quality considered to be of good as it does no
 
 For the polished assembly quality check, BUSCO analysis performed using two plant sets viridiplantae_odb10 and embryophyta_odb10 and the later was considered as the final output. According to it only 9.4% is completed BUSCOs. This is acceptable as only one chromosome is assembled form the whole genome. 
 
-<html>
-<body>
-<!--StartFragment--><h3 data-start="151" data-end="220" class=""><strong data-start="158" data-end="220">BUSCO Summary (Lineage: <em data-start="184" data-end="203">embryophyta_odb10</em>, n=1614 genes)</strong></h3>
-<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
-Metric | Value
--- | --
-Complete BUSCOs (C) | 9.4% (152 genes)
-└─ Single-copy (S) | 9.0% (146 genes)
-└─ Duplicated (D) | 0.4% (6 genes)
-Fragmented BUSCOs (F) | 0.4% (7 genes)
-Missing BUSCOs (M) | 90.2% (1455 genes)
-Total BUSCO groups searched (n) | 1614
-Genes with internal stop codons | 6
-
-</div></div><!--EndFragment-->
-</body>
-</html>
+| Metric                              | Value                        |
+|-----------------------------------|------------------------------|
+| **Complete BUSCOs (C)**            | 9.4% (152 genes)             |
+| └─ Single-copy (S)                 | 9.0% (146 genes)             |
+| └─ Duplicated (D)                  | 0.4% (6 genes)               |
+| **Fragmented BUSCOs (F)**          | 0.4% (7 genes)               |
+| **Missing BUSCOs (M)**             | 90.2% (1455 genes)           |
+| **Total BUSCO groups searched (n)**| 1614                         |
+| **Genes with internal stop codons**| 6                            |
 
 ## References 
 1. 
