@@ -42,7 +42,7 @@ Overall assembly quality was then checked with both QUAST and BUSCO tools to ver
 
 
 
-## Assembly quality check with QUAST and BUSCO 
+## Assembly quality check with QUAST
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/QUAST.jpg" width="600" title="Figure 05 : QUAST report"/>
 
 According to this report assembly quality considered to be of good as it does not contain any 'N' s in the assembly contigs. 
