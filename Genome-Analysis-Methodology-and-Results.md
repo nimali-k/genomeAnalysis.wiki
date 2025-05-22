@@ -55,7 +55,16 @@ For the polished assembly quality check, BUSCO analysis performed using two plan
 | **Fragmented BUSCOs (F)**          | 0.4% (7 genes)               |
 | **Missing BUSCOs (M)**             | 90.2% (1455 genes)           |
 | **Total BUSCO groups searched (n)**| 1614                         |
-| **Genes with internal stop codons**| 6                            |
+| **Genes with internal stop codons**| 6                            | 
+
+### Assembly Stats Summary
+
+| Metric         | Value         |
+|----------------|---------------|
+| Contigs        | 57            |
+| Total Length   | 17,083,225 bp |
+| N50            | 1 Mb          |
+| Percent Gaps   | 0%            |
 
 ## References 
 1. 
