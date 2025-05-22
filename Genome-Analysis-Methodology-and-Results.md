@@ -74,8 +74,18 @@ For the polished assembly quality check, BUSCO analysis performed using two plan
 | N50            | 1 Mb          |
 | Percent Gaps   | 0%            |
 
+## Repeat Masking the assembly for repeats and inconsistency
+
+## Structural and functional annotation 
+
+## Differential expression analysis
+
+### Feature Counts
+
+### DESeq2 Analysis 
+
 ## References 
-1. 
+
 
 
 
