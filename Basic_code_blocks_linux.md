@@ -28,7 +28,42 @@ ls -lh
 
 Copy files 
 
- scp -r nimkup@rackham.uppmax.uu.se:/domus/h1/nimkup/genomeAnalysis/results/eggnog_results2/ "E:/MScUppsala/Sem2/GA/Project_lab/results/feature_count_all/"
+ scp -r nimkup@rackham.uppmax.uu.se:/domus/h1/nimkup/genomeAnalysis/results/eggnog_results2/ "E:/MScUppsala/Sem2/GA/Project_lab/results/feature_count_all/" 
+
+# To check assembly summary on bash 
+
+awk 'BEGIN {
+  total=0; n=0; max=0; min=1e12; covsum=0
+}
+!/^#/ {
+  len=$2; cov=$3
+  total += len
+  covsum += cov
+  if (len > max) max = len
+  if (len < min) min = len
+  n++
+}
+END {
+  printf "Number of contigs: %d\n", n
+  printf "Total assembly length: %.0f bp\n", total
+  printf "Average contig length: %.0f bp\n", total/n
+  printf "Longest contig: %d bp\n", max
+  printf "Shortest contig: %d bp\n", min
+  printf "Average coverage: %.1f×\n", covsum/n
+}' assembly_info.txt
+
+# to check how many circular and non circular 
+
+awk '!/^#/ {
+  if ($4 == "Y") circular++
+  else if ($4 == "N") noncircular++
+}
+END {
+  print "Circular contigs:", circular
+  print "Non-circular contigs:", noncircular
+}' assembly_info.txt
+ 
+
 
 
 
