@@ -4,8 +4,8 @@
 Raw data for the projects are very large(Total of 89 GB) hence they were copied as symbolic links from the shared project data folder at UPPMAX.  
 <table>
   <tr>
-    <td><img src="[https://github.com/nimali-k/genomeAnalysis/blob/main/images/OriginalData.jpg]" alt="Figure 01 : Original Data" width="300"/></td>
-    <td><img src="[https://github.com/nimali-k/genomeAnalysis/blob/main/images/symlinks_data.jpg]" alt="Figure 02: Symbolic links" width="300"/></td>
+    <td><!['Figure 01 : Original Data'](https://github.com/nimali-k/genomeAnalysis/blob/main/images/OriginalData.jpg) alt="Figure 01 : Original Data" width="300"/></td>
+    <td><!['Figure 02: Symbolic links'](https://github.com/nimali-k/genomeAnalysis/blob/main/images/symlinks_data.jpg) alt="Figure 02: Symbolic links" width="300"/></td>
   </tr>
 </table> 
 
