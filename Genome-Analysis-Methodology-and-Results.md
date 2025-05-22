@@ -1,7 +1,7 @@
 
-## 1. Raw data and symlinks 
+## 1. Raw data and symbolic links 
  
-Raw data for the projects are very large hence they were copied as simbolic links from the shared project data folder at UPPMAX.  
+Raw data for the projects are very large(Total of 89 GB) hence they were copied as symbolic links from the shared project data folder at UPPMAX.  
 
 Original Data             |  Symbolic links to the original 
 :-------------------------:|:-------------------------:
