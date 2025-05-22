@@ -34,7 +34,11 @@ Summary of the Flye assembler output:
 * Longest contig: 3459795 bp
 * Shortest contig: 642 bp
 * Average coverage: 399.3×
+* Circular contigs: 1
+* Non-circular contigs: 56
 
+Among 57 contigs there exist 1 circular contig and all other 56 contigs are linear contigs. Circular one might belong to a plasmid or a cell organelle. 
+Overall assembly quality was then checked with both QUAST and BUSCO tools to verify initial results. 
 
 ## References 
 1. 
