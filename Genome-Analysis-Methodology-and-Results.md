@@ -17,6 +17,7 @@ For the initial assembly and analysis cleaned/pre-processed nanopore reads were 
 
 <!--!['Figure 03 : Per base Sequence quality for raw data'](https://github.com/nimalik/genomeAnalysis/blob/main/images/seq_quality_forward_untrimmed.jpg)-->
 <img src="https://raw.githubusercontent.com/nimali-k/genomeAnalysis/main/images/seq_quality_forward_untrimmed.jpg" title="Figure 03 : Per base Sequence quality for raw data" width="400"/>
+<img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/seq_content.jpg" width="400" title="Figure 04 : Per base sequence content for raw data"/>
 
 Sequences were of good quality except for a few bases(15 on the strands) which were trimmed using Trimmomatic tools( Using Trimmomatic/0.39 version at UPPMAX cluster, [Trimmomatic](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/3_trim_reads.sh)) 15 bases were removed from both the forward and reverse reads and the adapters were removed to obtain good quality reads. 
 
