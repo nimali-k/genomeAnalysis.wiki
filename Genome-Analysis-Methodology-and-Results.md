@@ -1,5 +1,5 @@
 
-## 1. Raw data and symbolic links 
+## Raw data and symbolic links 
  
 Raw data for the projects are very large(Total of 89 GB) hence they were copied as symbolic links from the shared project data folder at UPPMAX.  
 
@@ -11,7 +11,7 @@ Raw data for the projects are very large(Total of 89 GB) hence they were copied 
 
 The reads were generated using Illumina and Oxford-Nanopore sequencing to be used at various stages of the analysis pipeline to fulfil the various requirements of the initial data. Cleaned Nanopore reads were used for the assembly and the assembly was polished with Illumina raw sequence reads(See Polishing section). Illumina Hi-C data were used for scaffolding of the assembled genome.
                                                         
-## 2. Read quality check with FASTQC and Pre-processing with Trimmomatic.
+## Read quality check with FASTQC and Pre-processing with Trimmomatic.
  
 For the initial assembly and analysis cleaned/pre-processed nanopore reads were used and Illumina data were checked with FASTQC to ensure the quality of the data and adapter trimming were performed.  Sequences were checked with FastTQC quality checker (Using [FastQC/0.11.9](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) version on UPPMAX cluster: [FastQC](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/1_quality_check_fastqc.sh)) for their per base sequence quality, adapter content, GC content ..etc. 
 
@@ -21,7 +21,7 @@ For the initial assembly and analysis cleaned/pre-processed nanopore reads were 
 
 Sequences were of good quality except for a few bases(15 on the strands) which were trimmed using Trimmomatic tools( Using Trimmomatic/0.39 version at UPPMAX cluster, [Trimmomatic](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/3_trim_reads.sh)) 15 bases were removed from both the forward and reverse reads and the adapters were removed to obtain good quality reads.  
 
-## 3.De Novo Genome assembly of Nanopore reads
+## De Novo Genome assembly of Nanopore reads
 
 De Novo genome assembly for the pseudochromosome 3 of N. japonicum performed using the Flye/2.9.5 assembler available at UPPMAX cluster[See [Assembly_script](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/2_assembly_flye.sh)]. For the assembly cleaned nanopore reads were used.  Flye is mostly used for noisy long reads(specially Eukaryotic genome assembly) obtained by  Oxford Nanopore Technologies (ONT) or PACBio reads. 
 Since the genome has to be polished with Illumina short reads, usage of Flye is considered as a better approach to have a fewer contigs with higher N50 value.   
@@ -38,7 +38,11 @@ Summary of the Flye assembler output:
 * Non-circular contigs: 56
 
 Among 57 contigs there exist 1 circular contig and all other 56 contigs are linear contigs. Circular one might belong to a plasmid or a cell organelle. 
-Overall assembly quality was then checked with both QUAST and BUSCO tools to verify initial results. 
+Overall assembly quality was then checked with both QUAST and BUSCO tools to verify if the assembly is good enough to proceed with. 
+
+## Assembly quality check with QUAST and BUSCO 
+<img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/QUAST.jpg" width="600" title="Figure 05 : QUAST report"/>
+ 
 
 ## References 
 1. 
