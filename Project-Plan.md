@@ -63,6 +63,7 @@ Data used for the project available at National Genomics Data Center (NGDC; http
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
 | Assemble the genome with different assemblers or parameters | May 8 | May 15 | 20 | Flye,Canu|
 | Evaluate the assemblers | May 8 | May 20| 5 | Mercury, MUMmerplot|
+| Genome scaffolding | May 8 | May 22| 5 |YAHS|
 | Assemble and annotate the chloroplast genome | May 10 | May 22| 10 | Metabat, GetOrganelle, BRAKER |
  
 
