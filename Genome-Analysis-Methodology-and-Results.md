@@ -23,6 +23,18 @@ Sequences were of good quality except for a few bases(15 on the strands) which w
 
 ## 3.De Novo Genome assembly of Nanopore reads
 
+De Novo genome assembly for the pseudochromosome 3 of N. japonicum performed using the Flye/2.9.5 assembler available at UPPMAX cluster[See [Assembly_script](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/2_assembly_flye.sh)]. For the assembly cleaned nanopore reads were used.  Flye is mostly used for noisy long reads(specially Eukaryotic genome assembly) obtained by  Oxford Nanopore Technologies (ONT) or PACBio reads. 
+Since the genome has to be polished with Illumina short reads, usage of Flye is considered as a better approach to have a fewer contigs with higher N50 value.   
+
+Summary of the Flye assembler output: 
+
+* Number of contigs: 57
+* Total assembly length: 17055406 bp
+* Average contig length: 299218 bp
+* Longest contig: 3459795 bp
+* Shortest contig: 642 bp
+* Average coverage: 399.3×
+
 
 ## References 
 1. 
