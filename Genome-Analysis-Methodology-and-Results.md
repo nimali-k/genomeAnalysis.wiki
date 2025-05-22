@@ -85,6 +85,20 @@ For the polished assembly quality check, BUSCO analysis performed using two plan
 ### DESeq2 Analysis 
 #### MA-Plot 
 
+<img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/MA_PLot_DE.png" width="600" title="Figure 0 : MA plot"/>
+
+#### Volcano Plot 
+
+<img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/volcanoPlot_DE.png" width="600" title="Figure 0 : Volcano plot"/>
+
+#### Heatmap 
+
+<img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/Heatmap.png" width="600" title="Figure 0 : Heatmap plot"/>
+
+#### PCA 
+
+<img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/pca_DE.png" width="600" title="Figure 0 : PCA plot"/>
+
 ## References 
 
 
