@@ -5,7 +5,7 @@ Raw data for the projects are very large(Total of 89 GB) hence they were copied 
  
 Original Data             |  Symbolic links to the original 
 :-------------------------:|:-------------------------:
-!['Figure 02 : Original Data'](https://github.com/nimali-k/genomeAnalysis/blob/main/images/OriginalData.jpg)  |  ![Symbolic links](https://github.com/nimali-k/genomeAnalysis/blob/main/images/symlinks_data.jpg)
+!['Figure 01 : Original Data'](https://github.com/nimali-k/genomeAnalysis/blob/main/images/OriginalData.jpg)  |  ![Figure 02: Symbolic links](https://github.com/nimali-k/genomeAnalysis/blob/main/images/symlinks_data.jpg)
 
 The reads were generated using Illumina and Oxford-Nanopore sequencing to be used at various stages of the analysis pipeline to fulfil the various requirements of the initial data. Cleaned Nanopore reads were used for the assembly and the assembly was polished with Illumina raw sequence reads(See Polishing section). Illumina Hi-C data were used for scaffolding of the assembled genome.
                                                         
@@ -13,7 +13,9 @@ The reads were generated using Illumina and Oxford-Nanopore sequencing to be use
  
 For the initial assembly and analysis cleaned/pre-processed nanopore reads were used and Illumina data were checked with FASTQC to ensure the quality of the data and adapter trimming were performed.  Sequences were checked with FastTQC quality checker (Using FastQC/0.11.9 version on UPPMAX cluster: [FastQC](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/1_quality_check_fastqc.sh)) for their per base sequence quality, adapter content, GC content ..etc. 
 
-Sequences were of good quality except for a few bases(15 on the strands) which were trimmed using Trimmomatic tools( Using trimmomatic/0.39 version at UPPMAX cluster, [Trimmomatic](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/3_trim_reads.sh))
+!['Figure 03 : Per base Sequence quality'](https://github.com/nimali-k/genomeAnalysis/blob/main/images/forwaredR1_fastq.jpg)
+
+Sequences were of good quality except for a few bases(15 on the strands) which were trimmed using Trimmomatic tools( Using trimmomatic/0.39 version at UPPMAX cluster, [Trimmomatic](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/3_trim_reads.sh)) 15 bases were removed from both the forward and reverse reads and the adapters were removed to obtain good quality reads. 
 
 
 ## References 
