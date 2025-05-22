@@ -10,11 +10,11 @@ The reads were generated using Illumina and Oxford-Nanopore sequencing to be use
                                                         
 ## 2. Read quality check with FASTQC and Pre-processing with Trimmomatic.
  
-For the initial assembly and analysis cleaned/pre-processed nanopore reads were used and Illumina data were checked with FASTQC to ensure the quality of the data and adapter trimming were performed.  Sequences were checked with FastTQC quality checker (Using FastQC/0.11.9 version on UPPMAX cluster: [FastQC](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/1_quality_check_fastqc.sh)) for their per base sequence quality, adapter content, GC content ..etc. 
+For the initial assembly and analysis cleaned/pre-processed nanopore reads were used and Illumina data were checked with FASTQC to ensure the quality of the data and adapter trimming were performed.  Sequences were checked with FastTQC quality checker (Using [FastQC/0.11.9](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) version on UPPMAX cluster: [FastQC](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/1_quality_check_fastqc.sh)) for their per base sequence quality, adapter content, GC content ..etc. 
 
-!['Figure 03 : Per base Sequence quality'](https://github.com/nimali-k/genomeAnalysis/blob/main/images/forwaredR1_fastq.jpg)
+!['Figure 03 : Per base Sequence quality for raw data'](https://github.com/nimali-k/genomeAnalysis/blob/main/images/seq_quality_forward_untrimmed.jpg)
 
-Sequences were of good quality except for a few bases(15 on the strands) which were trimmed using Trimmomatic tools( Using trimmomatic/0.39 version at UPPMAX cluster, [Trimmomatic](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/3_trim_reads.sh)) 15 bases were removed from both the forward and reverse reads and the adapters were removed to obtain good quality reads. 
+Sequences were of good quality except for a few bases(15 on the strands) which were trimmed using Trimmomatic tools( Using Trimmomatic/0.39 version at UPPMAX cluster, [Trimmomatic](https://github.com/nimali-k/genomeAnalysis/blob/main/codes/3_trim_reads.sh)) 15 bases were removed from both the forward and reverse reads and the adapters were removed to obtain good quality reads. 
 
 
 ## References 
