@@ -38,16 +38,17 @@ Summary of the Flye assembler output:
 * Non-circular contigs: 56
 
 Among 57 contigs there exist 1 circular contig and all other 56 contigs are linear contigs. Circular one might belong to a plasmid or a cell organelle. 
-Overall assembly quality was then checked with both QUAST and BUSCO tools to verify if the assembly is good enough to proceed with. 
-
+Assembly length is approximately 17.1 MB and the largest contig has 3.4 MB is an indication of the continuity of the assembly. The average coverage reached nearly to 400x indicates the assembly having higher sequencing depths. Overall assembly quality was then checked with both QUAST tools to further verify if the assembly is good enough to proceed with. 
 
 
 ## Assembly quality check with QUAST
+
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/QUAST.jpg" width="600" title="Figure 05 : QUAST report"/>
 
 According to this report assembly quality considered to be of good as it does not contain any 'N' s in the assembly contigs. 
 
 ## Polish the assembly with Pilon 
+
 
 ## Quality check of the polished assembly using BUSCO
 
