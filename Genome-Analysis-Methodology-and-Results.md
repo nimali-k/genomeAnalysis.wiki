@@ -40,12 +40,20 @@ Summary of the Flye assembler output:
 Among 57 contigs there exist 1 circular contig and all other 56 contigs are linear contigs. Circular one might belong to a plasmid or a cell organelle. 
 Overall assembly quality was then checked with both QUAST and BUSCO tools to verify if the assembly is good enough to proceed with. 
 
+
+
 ## Assembly quality check with QUAST and BUSCO 
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/QUAST.jpg" width="600" title="Figure 05 : QUAST report"/>
 
 According to this report assembly quality considered to be of good as it does not contain any 'N' s in the assembly contigs. 
 
+## Polish the assembly with pilon 
+
+## Quality check of the polished assembly using BUSCO
+
 For the polished assembly quality check, BUSCO analysis performed using two plant sets viridiplantae_odb10 and embryophyta_odb10 and the later was considered as the final output. According to it only 9.4% is completed BUSCOs. This is acceptable as only one chromosome is assembled form the whole genome. 
+
+### BUSCO Summary 
 
 | Metric                              | Value                        |
 |-----------------------------------|------------------------------|
