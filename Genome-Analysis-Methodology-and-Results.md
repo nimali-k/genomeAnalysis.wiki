@@ -44,9 +44,11 @@ Among the 57 contigs, one is circular, while the remaining 56 are linear. The ci
 
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/QUAST.jpg" width="600" title="Figure 05 : QUAST report"/>
 
-According to this report assembly quality considered to be of good as it does not contain any 'N' s in the assembly contigs. 
+Report indicates there are no missing nucleotides or unknown nucleotides as the "N" s are zero which can be interpreted as complete sequence compilation with no gaps or unknown bases. Having N50 of 1702682 bp indicates good continuity of the contigs.  The L50 value of 4 and L75 0f 7 indicates only 4 contigs could make the half of the genome length and 7 contigs are could to make 75% of the genome length respectively, which also are indications of good assembly quality.  
 
 ## Polish the assembly with Pilon 
+
+After checking the quality of the assembly, sequencing errors were corrected and assembly quality was improved using the Pilon tool and Illumina short-read sequences. Pilon polishing improved the assembly by fixing various SNPs and small indels, specially on contig 10 and contig 101. Some complex regions were fixed with small fixes but lager part of the region remained unresolved.  
 
 
 ## Quality check of the polished assembly using BUSCO
@@ -75,6 +77,8 @@ For the polished assembly quality check, BUSCO analysis performed using two plan
 | Percent Gaps   | 0%            |
 
 ## Repeat Masking the assembly for repeats and inconsistency
+
+A custom library for a _N.japonicum_ species was built using RepeatModeller before using the RepeatMasker to identify repetitive regions specific to the species. Repeat masker then used as a tool to locate and mark the repetitive regions of the polished genome and it will be passed to the annotation with Braker and EggNoG mapper.  
 
 ## Structural and functional annotation 
 
