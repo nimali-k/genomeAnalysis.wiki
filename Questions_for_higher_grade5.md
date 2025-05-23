@@ -1,6 +1,8 @@
 ### Reads quality control 
 
-1. How is the quality of your data? 
+1. How is the quality of your data?  
+
+The raw data are of good quality except for a few bases(15 on the strands) and were trimmed at the pre-processing step. 
 
 2. How important is read preprocessing for downstream analyses and why? 
 
