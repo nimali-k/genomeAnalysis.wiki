@@ -144,7 +144,6 @@ Table 04: Top 10 Downregulated Differently Expressed Genes
 #### PCA 
 
 PCA (Principal Component Analysis) is a method that reduces complex data to show key differences between two or more groups. Here, we used PCA on gene expression data from heat-treated and control samples. The analysis clearly separated the two groups, showing that heat treatment causes distinct changes in gene expression.
-
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/pca_DE.png" width="600" title="Figure 0 : PCA plot"/>
 
 
