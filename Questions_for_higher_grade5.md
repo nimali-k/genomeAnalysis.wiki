@@ -2,27 +2,45 @@
 
 1. How is the quality of your data?  
 
-The raw data are of good quality except for a few bases(15 on the strands) and were trimmed at the pre-processing step. 
+The raw data are of good quality except for a few bases(15 on the strands) and were trimmed at the pre-processing step. The low quality tails were removed using Trimmomatic tools.
 
-2. How important is read preprocessing for downstream analyses and why? 
+2. How important is read preprocessing for downstream analyses and why?  
 
-3. What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?
+Preprocessing is a very crucial step because removing low-quality bases and adapters improves assembly accuracy and mapping rates, reducing errors in downstream analysis. To have a final assembly of good quality and inferences preprocessing and cleaning need to be done thorughly. 
+
+3. What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses? 
+
+For the project the FastQC report produced a very good quality report. "Fails” in FastQC reports are usually caused by issues like low base quality, adapter contamination, overrepresented sequences, or GC content bias. These problems can lead to poor read alignment or inaccurate variant calling in downstream analyses. Addressing them with preprocessing helps ensure cleaner, more reliable data.
 
 ### Reads preprocessing 
 
 4. How many reads have been discarded after trimming? 
 
+Only 15 bases form both forward and reverse reads were removed. 
+
 5. How can this affect your future analyses and results? 
+
+This will certainly improve my assembly as the bases are of ambiguous on the leading and trailing ends. 
 
 6. How is the quality of your data after trimming? 
 
+Trimmed data of very good quality as it  
+
 7. What quality threshold did you choose for the leading/trailing/slidingwindow parameters, and why? 
+
+I used following parameters, for adapter removal and crop the nosy bases at head. 
+
+ILLUMINACLIP:$TRIMMOMATIC_ADAPTERS/TruSeq3-PE.fa:2:30:10 \
+LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 HEADCROP:15 MINLEN:36
 
 ### Genome and Metagenome Assembly 
 
 8. What are the k-mers? What are the problems and benefits of choosing a small or a large k-mer? 
 
+
 9. Some assemblers can include a read-correction step before doing the assembly. What is this step doing? 
+
+
 
 ### Annotation 
 
