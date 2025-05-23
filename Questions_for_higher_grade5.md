@@ -73,9 +73,11 @@ It corrects sequencing errors in reads by identifying and fixing mismatches or i
 
 17. What effect and implications does the p-value selection have on the expression results? 
 
+Stricter p-values reduce false positives but may miss true positives.
 
 18. What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant? 
  
+q-value adjusts p-value for multiple testing (FDR). Use q-values to determine significance.
 
 19. What would you do to increase the statistical power of your expression analysis?
 
