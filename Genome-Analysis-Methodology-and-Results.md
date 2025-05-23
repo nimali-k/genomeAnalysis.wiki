@@ -95,6 +95,8 @@ The cleaned GFF file was used with EggNOG mapper to annotate the functions of th
 
 ### Feature Counts
 
+Features were extracted from the cleaned GFF file  using a R script 
+
 Table 03:  Top 10 Upregulated Differently Expressed Genes
 
 | **Gene ID**         | **log2FC** | **padj**        | **Description**                            | **COG Category** |
