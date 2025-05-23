@@ -63,6 +63,22 @@ END {
   print "Non-circular contigs:", noncircular
 }' assembly_info.txt
  
+#extract braker.gff3 file content 
+
+# Count predicted genes
+grep -c -w "gene" braker.gff3
+
+# Count transcripts (mRNA entries)
+grep -c -w "mRNA" braker.gff3
+
+# Count CDS features
+grep -c -w "CDS" braker.gff3
+
+# Count exons
+grep -c -w "exon" braker.gff3
+ 
+
+
 
 
 
