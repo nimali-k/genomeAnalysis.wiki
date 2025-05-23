@@ -85,10 +85,30 @@ A custom library for a _N.japonicum_ species was built using RepeatModeller befo
 
 ## Structural and functional annotation 
 
+Before the annotation RNA sequence data for the Control were aligned to the repeat masked assembly file using HISAT2 tools. This is an essential step to generate accurate hints for the gene prediction tools and it will improve the structural annotation by identifying the intron-exon boundaries.  
+
+Structural annotation with Braker was a major bottleneck in this analysis because of version and environment setup issues (see [Issues](https://github.com/nimali-k/genomeAnalysis/wiki/Issues-and-Suggestions)). Once the runtime environment was properly configured, Braker performed well. Braker identified a total of 3217 transcripts/mRNA entries, 17717 CDS features and exons in total. Since the braker.gff3 file was not standardized, it was cleaned with AGAT tool to make the cleaned GFF(General Feature Format) file.
+
+The cleaned GFF file was used with EggNOG mapper to annotate the functions of the genome.  
 
 ## Differential expression analysis
 
 ### Feature Counts
+
+### Top 10 Differentially Expressed Genes
+
+| **Gene ID**         | **log2FC** | **padj**        | **Description**                            | **COG Category** |
+|---------------------|------------|------------------|---------------------------------------------|------------------|
+| NJAPG00000000505    | 2.36       | 2.81e-12         | Vasohibin                                  | S                |
+| NJAPG00000014807    | 4.96       | 6.29e-19         | Cell division cycle protein 48             | O                |
+| NJAPG00000014813    | 5.70       | 2.55e-16         | Cell division cycle protein 48 homolog     | O                |
+| NJAPG00000017433    | 5.26       | 9.14e-18         | –                                           | –                |
+| NJAPG00000018266    | 5.69       | 9.14e-18         | –                                           | –                |
+| NJAPG00000026401    | 3.59       | 2.19e-18         | YGGT family                                 | S                |
+| NJAPG00000037783    | 4.42       | 5.88e-17         | –                                           | –                |
+| NJAPG00000038645    | 3.70       | 6.29e-19         | –                                           | –                |
+| NJAPG00000043657    | 3.52       | 1.02e-12         | Chaperonin (HSP60) family                   | O                |
+| NJAPG00000057475    | 4.28       | 5.79e-14         | Heat shock protein 70 family      
 
 ### DESeq2 Analysis 
 #### MA-Plot 
