@@ -151,7 +151,7 @@ Heatmap clusters the different expression levels of the top 10 upregulated and d
 
 #### PCA 
 
-PCA (Principal Component Analysis) is a method that simplifies large datasets to show the main differences between groups. We used PCA to compare gene expression in heat-treated and normal samples. The results showed that the two groups are clearly different, meaning heat treatment changes gene expression.
+PCA (Principal Component Analysis) is a method that simplifies large datasets to show the main differences between groups. PCA analysis was used to compare gene expression in heat-treated and normal samples. The results showed that the two groups are clearly different, meaning heat treatment changes gene expression.
 
 The first PCA component (PC1) explains 69% of the differences, which is good. But the second component (PC2) only explains 19%, meaning the separation isn’t as strong. This suggests that while heat treatment has a clear effect, other factors might also be involved. 
  
