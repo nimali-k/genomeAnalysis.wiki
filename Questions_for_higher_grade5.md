@@ -48,11 +48,16 @@ It corrects sequencing errors in reads by identifying and fixing mismatches or i
 
 10. How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ? 
 
+
 11. How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem? Binning evaluation 
+
 
 12. What is the difference between the estimates of “contamination” and “heterogeneity”? 
 
-13. Is it useful to have a rough ID of your assembled genome? Why? Homology search 
+
+13. Is it useful to have a rough ID of your assembled genome? Why? 
+
+### Homology search 
 
 14. What is the e-value and the bitscore? How do they relate to your database’s size? Do we expect low or high values of e-values and bitscores for the best blast matches? 
 
@@ -60,12 +65,18 @@ It corrects sequencing errors in reads by identifying and fixing mismatches or i
 
 15. What can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects? 
 
+
 16. Why can there be reads that don’t align to genes? How does that relate to the type of sequencing data you are mapping? 
+
 
 ### Expression analyses 
 
 17. What effect and implications does the p-value selection have on the expression results? 
 
+
 18. What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant? 
+ 
 
 19. What would you do to increase the statistical power of your expression analysis?
+
+I would use more reads and use proper normalization techniques and also if I can reduce the variablity in data specially for samples like heat-treatment 2 I would do.
