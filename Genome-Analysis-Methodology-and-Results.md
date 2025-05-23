@@ -95,7 +95,7 @@ The cleaned GFF file was used with EggNOG mapper to annotate the functions of th
 
 ### Feature Counts
 
-### Top 10 Differentially Expressed Genes
+### Top 10 Upregulated Differently Expressed Genes
 
 | **Gene ID**         | **log2FC** | **padj**        | **Description**                            | **COG Category** |
 |---------------------|------------|------------------|---------------------------------------------|------------------|
@@ -109,6 +109,22 @@ The cleaned GFF file was used with EggNOG mapper to annotate the functions of th
 | NJAPG00000038645    | 3.70       | 6.29e-19         | –                                           | –                |
 | NJAPG00000043657    | 3.52       | 1.02e-12         | Chaperonin (HSP60) family                   | O                |
 | NJAPG00000057475    | 4.28       | 5.79e-14         | Heat shock protein 70 family      
+
+Table : Top 10 Downregulated Differently Expressed Genes
+ 
+| **Gene ID**         | **log2FC** | **padj**        | **Description**                                                                 | **COG Category** |
+|---------------------|------------|------------------|----------------------------------------------------------------------------------|------------------|
+| NJAPG00000008120    | -4.04      | 3.31e-11         | –                                                                                | –                |
+| NJAPG00000009797    | -5.80      | 1.93e-11         | ABC transporter A family member                                                 | I                |
+| NJAPG00000019299    | -4.03      | 2.81e-12         | –                                                                                | –                |
+| NJAPG00000019319    | -2.72      | 1.40e-12         | Protein CUP-SHAPED COTYLEDON (CUC1)                                             | K                |
+| NJAPG00000023648    | -2.90      | 3.64e-11         | ABC transporter superfamily, ABCG, PDR subfamily                                | Q                |
+| NJAPG00000034589    | -4.05      | 3.64e-11         | Remorin-like                                                                    | S                |
+| NJAPG00000035133    | -3.66      | 1.00e-17         | Nucleobase-ascorbate transporter                                                | F                |
+| NJAPG00000035980    | -2.66      | 7.31e-12         | –                                                                                | –                |
+| NJAPG00000050314    | -6.31      | 2.03e-11         | WRKY Transcription Factor                                                       | K                |
+| NJAPG00000053808    | -3.37      | 3.84e-11         | deSI-like protein At4g17486                                                     | S                |
+
 
 ### DESeq2 Analysis 
 #### MA-Plot 
