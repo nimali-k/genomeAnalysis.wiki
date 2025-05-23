@@ -9,7 +9,7 @@ Raw data for the projects are very large(Total of 89 GB) hence they were copied 
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/symlinks_data.jpg" title="Figure 01 : Symbolic Data" width="400"/>
 <!--!['Figure 02: Symbolic links'](https://github.com/nimali-k/genomeAnalysis/blob/main/images/symlinks_data.jpg)-->
 
-Figure 01: Original Data   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Figure 02: Symbolic linked data
+<!--Figure 01: Original Data   &nbsp;&nbsp;&nbsp;&nbsp; <span style="padding-left: 20px;"> Figure 02: Symbolic linked data</span>-->
 
 The reads were generated using Illumina and Oxford-Nanopore sequencing to be used at various stages of the analysis pipeline to fulfil the various requirements of the initial data. Cleaned Nanopore reads were used for the assembly and the assembly was polished with Illumina raw sequence reads(See Polishing section). Illumina Hi-C data were used for scaffolding of the assembled genome.
 
@@ -156,11 +156,6 @@ PCA (Principal Component Analysis) is a method that simplifies large datasets to
 The first PCA component (PC1) explains 69% of the differences, which is good. But the second component (PC2) only explains 19%, meaning the separation isn’t as strong. This suggests that while heat treatment has a clear effect, other factors might also be involved. 
  
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/pca_DE_cropped.png" width="600" title="Figure 0 : PCA plot"/>
-
-
-
-
-
 
 
 ***
