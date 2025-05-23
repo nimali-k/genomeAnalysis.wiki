@@ -63,32 +63,84 @@ Assembly graphs (assembly_graph.gv) provided by Flye like assemblers, visualizes
 
 Figure 01: Assembly graph from Flye assembler 
 
-6. What intermediate steps generate informative output about the assembly? 
+6. What intermediate steps generate informative output about the assembly?  
+
+Various steps can be performed to ensure that the final output of the assembly would be of good quality.
+
+* Preprocessing: Raw reads are cleaned to remove low-quality sequences and correct errors (especially in long-read data).
+* Contig Construction: Overlapping reads are assembled into longer sequences called contigs using graph-based algorithms like Flye.
+* Scaffolding: Contigs are linked into scaffolds using paired-end or long-range data, when available.
+* Polishing: The assembly is refined by aligning raw reads back to correct small errors. Pilon was used for this purpose in the project. 
+* Quality Assessment: Metrics like N50, number of contigs, and completeness are used to evaluate the final assembly. 
+
+ For this project scaffolding was performed after the initial pipeline as an extra analysis. 
 
 7. How many contigs do you expect? How many do you obtain? 
 
+Theoretically and ideally only one contig is expected for this chromosome assembly as this assembly was performed for chromosome 3 of the _N.Japonicum _ species.  
+
+57 contigs were obtained. 
+
 8. What are “contigs”, “unitigs” and “scaffolds”? 
 
+* Contigs: Contiguous sequences assembled from raw sequence reads by overlapping checks.
+* Unitigs: Unambiguous contigs without branching in the assembly graph. These do not have branches or unresolved regions
+* Scaffolds: Contigs ordered and oriented with gaps. Usually these are longer sequences created by linking multiple contigs together.
+
+
 9. Do you expect the same result between different assemblers, for the same data? 
+ 
+No, different assemblers will produce different results for the same data. Depending on the algorithm, intermediate linkage steps, number of propagations during the assembly will provide different results. 
 
 10. What does it mean that coverage of a genome is 98% at depth of 40X? 
 
+ The proportion of the genome covered from the assembly is provided by the coverage and this covers 98% of the genome. 40x means the depth of the coverage, hence this indicates that each base in the genome is sequenced 40 times on average. These values can be considered as good quality assembly. 
+
 11. Would you expect to see other letters than A, T, G, C in the DNA sequence of an assembly? If so, what would they mean? 
+
+There can be other letters in the assembly. Most common ones are 'N's representing unknown or undetermined bases may be due to poor quality sequencing. Also there can be ambiguity codes (R,Y,S) indicate heterozygosity or uncertainty. Some other letters which can be found are: 
+
+* R: A or G
+* Y: C or T
+* S: G or C
+* W: A or T
+* K: G or T
+* M: A or C
+* B: C, G, or T (not A)
+* D: A, G, or T (not C)
+* H: A, C, or T (not G)
+* V: A, C, or G (not T)
+
 
 ### Assembly evaluation 
 
 12. What are the measures that we can use to summarize the quality of an assembly? Name and explain at least three. 
 
+To evaluate assembly quality measures like N50, number of contigs, GC content, coverage depth, BUSCO completeness ..etc can be used. 
+
+Number of contigs:
+A smaller number of contigs usually indicates a more complete and less fragmented assembly. A large number may due to issues like repeat regions or insufficient sequencing depth.
+
+Total Contig Length:
+This is the combined length of all contigs. It should closely match the expected genome size. Major differences could mean parts of the genome are missing or overassembled.
+
+N50 Value:
+N50 reflects the contig length at which half of the genome assembly is covered by contigs of that length or longer. Higher N50 values suggest better assembly continuity.
+
 13. How does your assembly compare with the reference assembly? What could have caused the differences? 
+
+
 
 14. Do you think your assembly is better/worse than the public one? 
 
-### Binning 
+
+
+### Binning -Will not answer 
 15. Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they? 
 
 16. Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins. a. Do the numbers add up? b. Is this expected? What does it mean? 
 
-### Binning evaluation
+### Binning evaluation -Will not answer 
 17. How does CheckM estimate the completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?
 
 ### Annotation 
@@ -101,7 +153,7 @@ Figure 01: Assembly graph from Flye assembler
 
 21. How can you evaluate the quality of the obtained functional annotation? 
 
-### Homology search 
+### Homology search  - Will not be answered as it is not relevant to the paper 
 
 22. What available variants of Blast+ are out there and what type of query/database do they use? 
 
@@ -121,7 +173,9 @@ Figure 01: Assembly graph from Flye assembler
 
 ### Read counting 
 
-29. In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts? 
+29. In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?  
+
+-Will not be answered 
 
 30. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed? 
 
