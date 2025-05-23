@@ -153,7 +153,7 @@ PCA (Principal Component Analysis) is a method that simplifies large datasets to
 
 The first PCA component (PC1) explains 69% of the differences, which is good. But the second component (PC2) only explains 19%, meaning the separation isn’t as strong. This suggests that while heat treatment has a clear effect, other factors might also be involved. 
  
-<img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/pca_DE.png" width="600" title="Figure 0 : PCA plot"/>
+<img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/pca_DE_cropped.png" width="600" title="Figure 0 : PCA plot"/>
 
 
 
