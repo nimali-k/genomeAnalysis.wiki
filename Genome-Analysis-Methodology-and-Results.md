@@ -58,7 +58,7 @@ After checking the quality of the assembly, sequencing errors were corrected and
 
 For the polished assembly quality check, BUSCO analysis performed using two plant sets viridiplantae_odb10 and embryophyta_odb10 and the later was considered as the final output. According to it only 9.4% is completed BUSCOs. This is acceptable as only one chromosome is assembled form the whole genome. 
 
-### BUSCO Summary 
+Table 01: BUSCO Summary 
 
 | Metric                              | Value                        |
 |-----------------------------------|------------------------------|
@@ -70,7 +70,7 @@ For the polished assembly quality check, BUSCO analysis performed using two plan
 | **Total BUSCO groups searched (n)**| 1614                         |
 | **Genes with internal stop codons**| 6                            | 
 
-### Assembly Stats Summary
+Table 02:  Assembly Stats Summary
 
 | Metric         | Value         |
 |----------------|---------------|
@@ -95,7 +95,7 @@ The cleaned GFF file was used with EggNOG mapper to annotate the functions of th
 
 ### Feature Counts
 
-### Top 10 Upregulated Differently Expressed Genes
+Table 03:  Top 10 Upregulated Differently Expressed Genes
 
 | **Gene ID**         | **log2FC** | **padj**        | **Description**                            | **COG Category** |
 |---------------------|------------|------------------|---------------------------------------------|------------------|
@@ -110,7 +110,7 @@ The cleaned GFF file was used with EggNOG mapper to annotate the functions of th
 | NJAPG00000043657    | 3.52       | 1.02e-12         | Chaperonin (HSP60) family                   | O                |
 | NJAPG00000057475    | 4.28       | 5.79e-14         | Heat shock protein 70 family      
 
-Table : Top 10 Downregulated Differently Expressed Genes
+Table 04: Top 10 Downregulated Differently Expressed Genes
  
 | **Gene ID**         | **log2FC** | **padj**        | **Description**                                                                 | **COG Category** |
 |---------------------|------------|------------------|----------------------------------------------------------------------------------|------------------|
