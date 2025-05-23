@@ -20,15 +20,15 @@ Only 15 bases form both forward and reverse reads were removed.
 
 5. How can this affect your future analyses and results? 
 
-This will certainly improve my assembly as the bases are of ambiguous on the leading and trailing ends. 
+This will certainly improve my assembly as the bases are of ambiguous on the leading and trailing ends. Discarding data may reduce the data volume but since this is very small it won't affect the analysis much.
 
 6. How is the quality of your data after trimming? 
 
-Trimmed data of very good quality as it  
+Trimmed data of very good quality. 
 
 7. What quality threshold did you choose for the leading/trailing/slidingwindow parameters, and why? 
 
-I used following parameters, for adapter removal and crop the nosy bases at head. 
+I used following parameters, for adapter removal and crop the nosy bases at head on both reads. 
 
 ILLUMINACLIP:$TRIMMOMATIC_ADAPTERS/TruSeq3-PE.fa:2:30:10 \
 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 HEADCROP:15 MINLEN:36
@@ -37,9 +37,11 @@ LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 HEADCROP:15 MINLEN:36
 
 8. What are the k-mers? What are the problems and benefits of choosing a small or a large k-mer? 
 
+k-mers are subsequences of length k. Small k leads to more overlaps but can cause repeats and misassemblies; large k reduces errors but needs higher coverage and may fragment assembly. 
 
 9. Some assemblers can include a read-correction step before doing the assembly. What is this step doing? 
 
+It corrects sequencing errors in reads by identifying and fixing mismatches or indels before assembly to improve contig accuracy.
 
 
 ### Annotation 
