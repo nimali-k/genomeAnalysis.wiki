@@ -137,11 +137,13 @@ The MA plot shows the log2 fold changes in gene expression between different exp
 
 #### Volcano Plot 
 
-Volcano plot indicate the 
+Volcano plot visualizes the expression differences between heat treatment and the control gene expressions with the x-axis representing the log2 fold change and the y-axis representing the p-value. The plot separates and visualizes the genes which are downregulated, upregulated or not significant. 
 
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/volcanoPlot_DE.png" width="600" title="Figure 0 : Volcano plot"/>
 
 #### Heatmap 
+
+Heatmap clusters the different expression levels of the top 10 upregulated and downregulated genes of the control and the treatment samples. 
 
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/Heatmap.png" width="600" title="Figure 0 : Heatmap plot"/>
 
