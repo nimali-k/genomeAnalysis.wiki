@@ -9,7 +9,7 @@ Raw data for the projects are very large(Total of 89 GB) hence they were copied 
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/symlinks_data.jpg" title="Figure 01 : Symbolic Data" width="400"/>
 <!--!['Figure 02: Symbolic links'](https://github.com/nimali-k/genomeAnalysis/blob/main/images/symlinks_data.jpg)-->
 
-Figure 01: Original Data                                                           Figure 02: Symbolic linked data
+Figure 01: Original Data   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Figure 02: Symbolic linked data
 
 The reads were generated using Illumina and Oxford-Nanopore sequencing to be used at various stages of the analysis pipeline to fulfil the various requirements of the initial data. Cleaned Nanopore reads were used for the assembly and the assembly was polished with Illumina raw sequence reads(See Polishing section). Illumina Hi-C data were used for scaffolding of the assembled genome.
 
