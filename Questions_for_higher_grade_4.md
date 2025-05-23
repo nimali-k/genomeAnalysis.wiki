@@ -225,7 +225,7 @@ According to the PCA (See question 32) graph there is difference between one tre
 
 ####30. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?  
 
-
+<img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/histogram_genes.png" width="600" title="Figure 0 : Histogram"/>
 
 ### Expression analyses 
 
