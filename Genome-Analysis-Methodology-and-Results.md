@@ -131,9 +131,13 @@ Table 04: Top 10 Downregulated Differently Expressed Genes
 ### DESeq2 Analysis 
 #### MA-Plot 
 
+The MA plot shows the log2 fold changes in gene expression between different experimental conditions. In this plot, each point represents a gene, with the x-axis (A) showing the average expression level across conditions and the y-axis (M) displaying the log2 fold change. The separation between distinct groups of genes—such as "Highly Upregulated ", "Upregulated", "Highly downregulated, "Downregulated", "Weak or no change" and "Not significant"—are fairly visible.  
+
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/MA_PLot_DE.png" width="600" title="Figure 0 : MA plot"/>
 
 #### Volcano Plot 
+
+Volcano plot indicate the 
 
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/volcanoPlot_DE.png" width="600" title="Figure 0 : Volcano plot"/>
 
@@ -143,7 +147,10 @@ Table 04: Top 10 Downregulated Differently Expressed Genes
 
 #### PCA 
 
-PCA (Principal Component Analysis) is a method that reduces complex data to show key differences between two or more groups. Here, we used PCA on gene expression data from heat-treated and control samples. The analysis clearly separated the two groups, showing that heat treatment causes distinct changes in gene expression.
+PCA (Principal Component Analysis) is a method that simplifies large datasets to show the main differences between groups. We used PCA to compare gene expression in heat-treated and normal samples. The results showed that the two groups are clearly different, meaning heat treatment changes gene expression.
+
+The first PCA component (PC1) explains 69% of the differences, which is good. But the second component (PC2) only explains 19%, meaning the separation isn’t as strong. This suggests that while heat treatment has a clear effect, other factors might also be involved. 
+ 
 <img src="https://github.com/nimali-k/genomeAnalysis/blob/main/images/pca_DE.png" width="600" title="Figure 0 : PCA plot"/>
 
 
